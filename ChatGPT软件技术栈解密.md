@@ -2,7 +2,8 @@ ChatGPT 点燃了通用AI浪潮，继农业革命、工业革命、计算机技�
 
 业界对 ChatGPT 的 AI 算法关注得比较多，但是 OpenAI 已经演变为服务数亿用户的平台服务。近3个月 ChatGPT 的 SLA 大约99%，也就是说平均每天大约有15分钟不可用，整体技术架构和可靠性也备受关注。
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123038-1c623c17-2667-47d1-8617-29a87d579c46.png)
+
 
 OpenAI 网站近90天状态图(绿色表示可用，其它表示异常)
 
@@ -17,14 +18,15 @@ OpenAI 几次故障报告
 Github 代码
 
 绘制了 ChatGPT 的主要软件技术栈大图。
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123105-a4d5d8b4-1263-4170-8eb8-2e62f5772db1.png)
+
 1、云服务
 
 OpenAI 是云时代的 AI 创业公司，所有业务都是架设在公有云上，在创业初期得到 AWS 的支持，下面这个对话是 OpenAI 截止2021年公开信息的回答：
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123129-4da20cc0-0cd3-4c25-a247-dd2ba14dd0d2.png)
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123149-32b0b456-b095-448d-829e-c15033c9ca53.png)
 
 上面这段话来自 OpenAI 的官网早期文章介绍，可以看到曾使用了大量 AWS 服务。
 
@@ -34,7 +36,7 @@ OpenAI 是云时代的 AI 创业公司，所有业务都是架设在公有云上
 
 2、数据库
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123184-f3a044d1-34c8-497a-b284-1478172e3d52.png)
 
 首先问 ChatGPT 自己，基本上都没有明确的答案。不过从官网职位和故障报告可以得到比较准确的信息：
 
@@ -44,7 +46,7 @@ ChatGPT 的核心业务数据保存在关系型数据库 PostgreSQL 中，这个
 
 同时使用了 Redis 集群作为缓存服务，在2023.3.20 ChatGPT 爆出了安全漏洞，部分用户可以看到其他人的聊天记录，就是因为踩了 Redis-py 在连接取消状态下会话错乱的 bug，CEO Sam Altman 也在 twitter 出来道歉。
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123206-51e107c4-6659-4e94-8821-f9d3f9b9a6ef.png)
 
 另外还在招聘中希望懂 CosmosDB，这个目前还不确认用在什么场景，CosmosDB 是 Azure 推出的多模数据库，支持 MongoDB、Cassandra、PostgreSQL、Gremlin 等兼容性接口，是微软在 NoSQL 领域的旗舰产品。
 
@@ -74,7 +76,7 @@ OpenAI 自己研发了面向 GPU 的算法框架 Triton，并且在 github 上�
 
 关于更细节的 AI 训练和部署服务架构还待挖掘。下图是来自网上陈巍博士分享的一张大模型典型架构图，供参考：
 
-图片
+![image](https://user-images.githubusercontent.com/10491375/228123234-34837058-655f-4d35-86bf-1b572350b85f.png)
 
 https://zhuanlan.zhihu.com/p/611464068
 
