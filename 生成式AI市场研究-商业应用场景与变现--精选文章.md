@@ -1,4 +1,4 @@
-`文章转自微信公众号“秦朔朋友圈”[AI应用的真钱景]((https://mp.weixin.qq.com/s?__biz=MzA3ODI5NDg0Mw==&mid=2654191530&idx=1&sn=5b61a363a0651499668f2c50ea987850&chksm=8483e5feb3f46ce857baa581d3798acd959ae0c6a2a00826e68d178fc6b2d736b0e4d6592a80&scene=21#wechat_redirect)`)
+文章转自微信公众号“秦朔朋友圈”[《AI应用的真钱景》](https://mp.weixin.qq.com/s?__biz=MzA3ODI5NDg0Mw==&mid=2654191530&idx=1&sn=5b61a363a0651499668f2c50ea987850&chksm=8483e5feb3f46ce857baa581d3798acd959ae0c6a2a00826e68d178fc6b2d736b0e4d6592a80&scene=21#wechat_redirect)
 # 引言
 AI基础技术突破之下，如何拥抱千年一次的时代机会，创造性开发出赚钱的应用，是每个企业、每个投资人在焦急思考的问题。既要避免成为先烈，又不能犹豫太久。
 # 核心观点摘要
