@@ -1,0 +1,1 @@
+Learn Prompting： https://learnprompting.org/zh-Hans/docs/category/prompt-engineering-ides
